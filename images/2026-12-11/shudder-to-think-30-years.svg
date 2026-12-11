@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="Shudder to Think: first album in 30 years, YES MACHINE due February 26 2027">
+<rect width="1200" height="560" fill="#111"/><path d="M0 470 L180 420 L320 465 L500 395 L690 450 L860 380 L1030 430 L1200 390 L1200 560 L0 560Z" fill="#7f1d1d"/>
+<g stroke="#ef4444" stroke-width="3" fill="none" opacity=".85"><path d="M80 500 L300 440 L430 485 L650 420"/><path d="M650 420 L760 490 L980 430 L1130 475"/><path d="M430 485 L520 540"/></g>
+<text x="70" y="100" font-family="Arial" font-size="30" letter-spacing="8" fill="#f87171" font-weight="bold">SHUDDER TO THINK</text>
+<text x="65" y="230" font-family="Georgia" font-size="118" fill="#fff" font-weight="bold">30 YEARS</text>
+<text x="70" y="300" font-family="Arial" font-size="36" fill="#e5e5e5">between studio albums — then this:</text>
+<line x1="70" y1="370" x2="1130" y2="370" stroke="#fff" stroke-width="5"/>
+<circle cx="110" cy="370" r="14" fill="#111" stroke="#fff" stroke-width="5"/><circle cx="1080" cy="370" r="18" fill="#dc2626" stroke="#fff" stroke-width="5"/>
+<text x="70" y="425" font-family="Arial" font-size="25" fill="#d4d4d4">previous records on Epic</text>
+<text x="760" y="335" font-family="Georgia" font-size="42" fill="#fff" font-weight="bold" font-style="italic">YES MACHINE</text>
+<text x="720" y="425" font-family="Arial" font-size="27" fill="#fff" font-weight="bold">FEB 26, 2027 · DISCHORD</text>
+<text x="820" y="150" font-family="Arial" font-size="28" fill="#fca5a5">7th studio album</text>
+<text x="820" y="195" font-family="Arial" font-size="28" fill="#fca5a5">9 tracks</text>
+<text x="820" y="240" font-family="Arial" font-size="28" fill="#fca5a5">lead single “The Whole”</text></svg>
