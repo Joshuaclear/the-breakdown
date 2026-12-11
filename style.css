@@ -77,3 +77,11 @@ footer.disclosure { max-width: 1060px; margin: 0 auto; padding: 1rem 1rem 2rem; 
 }
 
 header.masthead h1{text-transform:uppercase;letter-spacing:.02em}
+
+figure.banner{max-width:1060px;margin:.8rem auto 0;padding:0 1rem}
+figure.banner img{width:100%;height:auto;display:block}
+figure.wide{margin:0 0 1.2rem}
+figure.wide img{width:100%;max-height:460px;object-fit:cover}
+figure.wide img[src$=".svg"]{max-height:none;object-fit:contain}
+.lead figure{margin:0 0 1rem}
+.lead figure img[src$=".svg"]{aspect-ratio:auto;object-fit:contain}
