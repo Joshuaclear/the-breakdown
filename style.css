@@ -117,3 +117,6 @@ nav.sections a { white-space: normal; text-align: center; }
 article.story figure img { object-fit: contain; background: #111; }
 figure.wide img { object-fit: contain; background: #111; }
 figure.section-photo img { object-fit: contain; background: #111; }
+
+/* Lead photo whole, never cropped (2026-12-15 As I Lay Dying heads chopped by 16/8 cover frame). */
+.lead figure img { aspect-ratio: auto; object-fit: contain; height: auto; background: #0d2b38; }
