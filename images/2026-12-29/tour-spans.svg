@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400">
+<rect width="900" height="400" fill="#1d2733"/>
+<text x="40" y="52" font-family="Georgia, serif" font-size="27" fill="#f2e8d5">The 2027 dates in this edition</text>
+<line x1="60" y1="330" x2="840" y2="330" stroke="#8fa3b8" stroke-width="3"/>
+<g font-family="Verdana, sans-serif" font-size="15" fill="#c9d6e2">
+<text x="60" y="362">Feb</text><text x="215" y="362">Mar</text><text x="370" y="362">Apr</text><text x="525" y="362">May</text><text x="680" y="362">Jun</text>
+</g>
+<g font-family="Verdana, sans-serif" font-size="16">
+<rect x="95" y="96" width="150" height="40" rx="20" fill="#c8451b"/>
+<text x="112" y="122" fill="#ffffff">American Me · Feb 18–24</text>
+<rect x="215" y="152" width="185" height="40" rx="20" fill="#2e7d6b"/>
+<text x="232" y="178" fill="#ffffff">Citizen in Australia · Feb 26–Mar 4</text>
+<rect x="430" y="208" width="170" height="40" rx="20" fill="#7a4fa3"/>
+<text x="447" y="234" fill="#ffffff">Roadburn · Apr 15–18</text>
+<rect x="660" y="96" width="215" height="40" rx="20" fill="#b8860b"/>
+<text x="677" y="122" fill="#ffffff">Farewell Youth Fest · Jun 18–20</text>
+</g>
+<g fill="#f2e8d5"><circle cx="140" cy="330" r="6"/><circle cx="290" cy="330" r="6"/><circle cx="500" cy="330" r="6"/><circle cx="745" cy="330" r="6"/></g>
+</svg>
