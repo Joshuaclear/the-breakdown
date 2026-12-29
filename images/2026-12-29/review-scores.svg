@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400">
+<rect width="900" height="400" fill="#22252d"/>
+<text x="40" y="55" font-family="Georgia, serif" font-size="27" fill="#ffd9a0">Reviewed in this edition</text>
+<g font-family="Verdana, sans-serif" font-size="18" fill="#e8e8e8">
+<text x="40" y="125">Revnoir — Distorted Sound</text>
+<text x="40" y="215">Man With A Mission — Kerrang!</text>
+<text x="40" y="305">homewrecker. — Angry Metal Guy</text>
+</g>
+<rect x="40" y="140" width="640" height="26" fill="#3a3f4c"/><rect x="40" y="140" width="512" height="26" fill="#e06c2b"/>
+<text x="700" y="162" font-family="Verdana, sans-serif" font-size="20" fill="#ffd9a0">8/10</text>
+<rect x="40" y="230" width="500" height="26" fill="#3a3f4c"/><rect x="40" y="230" width="300" height="26" fill="#4f9db8"/>
+<text x="560" y="252" font-family="Verdana, sans-serif" font-size="20" fill="#ffd9a0">3/5</text>
+<text x="40" y="330" font-family="Verdana, sans-serif" font-size="17" fill="#b9c0cc">Year-end “Things You Might Have Missed” pick — no score given</text>
+</svg>
