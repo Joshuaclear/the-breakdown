@@ -12,8 +12,8 @@
 <text x="232" y="178" fill="#ffffff">Citizen in Australia · Feb 26–Mar 4</text>
 <rect x="430" y="208" width="170" height="40" rx="20" fill="#7a4fa3"/>
 <text x="447" y="234" fill="#ffffff">Roadburn · Apr 15–18</text>
-<rect x="660" y="96" width="215" height="40" rx="20" fill="#b8860b"/>
-<text x="677" y="122" fill="#ffffff">Farewell Youth Fest · Jun 18–20</text>
+<rect x="600" y="96" width="262" height="40" rx="20" fill="#b8860b"/>
+<text x="617" y="122" fill="#ffffff">Farewell Youth · Jun 18–20</text>
 </g>
 <g fill="#f2e8d5"><circle cx="140" cy="330" r="6"/><circle cx="290" cy="330" r="6"/><circle cx="500" cy="330" r="6"/><circle cx="745" cy="330" r="6"/></g>
 </svg>
